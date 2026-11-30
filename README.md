@@ -1,5 +1,4 @@
 ## Hi there 👋
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=220&section=header&text=Sakshith%20A%20R&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer%20%E2%80%A2%20Flutter%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20ML&descAlignY=58&descSize=18" width="100%" />
